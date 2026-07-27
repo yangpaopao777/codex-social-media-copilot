@@ -1,0 +1,4 @@
+interface:
+  display_name: "社媒助手 Codex 连接器"
+  short_description: "在 Codex 中连接并调用社媒助手开源 Server API"
+  default_prompt: "Use $connect-social-media-copilot to check and configure the Social Media Copilot MCP connection."
